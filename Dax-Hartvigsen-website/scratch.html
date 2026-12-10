@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summit Log | Dax Hartvigsen</title>
+  <link rel="stylesheet" href="scratch.css">
+</head>
+<body id="top">
+
+  <!-- Top navigation -->
+  <div class="topbar">
+    <a class="brand" href="#top">Summit Log</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#experience">Résumé</a>
+      <a href="app.html">histor.io (Web App)</a>
+    </nav>
+  </div>
+
+  <!-- Hero image with overlay caption -->
+  <div class="hero">
+    <img src="images/hero-hike.jpg" alt="Dax on a mountain trail">
+    <div class="hero-caption">
+      <h1>Three Summits on My List</h1>
+      <p>Kings Peak, Longs Peak, and Mt. Whitney are the three summits on my bucket list. This page covers what each climb takes and how I'd approach them.</p>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <!-- Sidebar table of contents (on-page anchors) -->
+    <div class="sidebar">
+      <h3>On this page</h3>
+      <ul>
+        <li><a href="#why">Why the mountains</a></li>
+        <li><a href="#plan">The summit plan</a></li>
+        <li><a href="#video">Trail preview</a></li>
+        <li><a href="#data">Parks by the numbers</a></li>
+        <li><a href="#gallery">Off the trail</a></li>
+        <li><a href="#app">Play my web app</a></li>
+      </ul>
+    </div>
+
+    <div class="main">
+
+      <!-- Why -->
+      <div class="card" id="why">
+        <h2>Why the mountains</h2>
+        <div class="split">
+          <div>
+            <p class="lead">Finance runs on deadlines and screens. Mountains run on weather, patience, and how well you prepared. I like having both in my life.</p>
+            <p>A big objective works like a deal: you scope it, plan around the risks, and then execute one step at a time. Each of these three peaks is a little harder than the last, so each one builds on the one before it.</p>
+          </div>
+          <div class="profile-graphic">
+            <img src="images/peaks-profile.svg" alt="Illustrated elevation comparison of Kings Peak, Longs Peak, and Mt. Whitney">
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="num">3</span><span class="label">state high points &amp; 14ers</span></div>
+          <div class="stat"><span class="num">42,292 ft</span><span class="label">combined summit elevation</span></div>
+          <div class="stat"><span class="num">~64 mi</span><span class="label">combined round-trip trail</span></div>
+        </div>
+      </div>
+
+      <!-- Ordered list with nested unordered lists -->
+      <div class="card" id="plan">
+        <h2>The summit plan</h2>
+        <p>In order of difficulty, the order I'd take them on:</p>
+        <ol class="summit-plan">
+          <li>Kings Peak, Utah (13,528 ft)
+            <ul>
+              <li>Highest point in Utah, deep in the High Uintas Wilderness</li>
+              <li>Henrys Fork Trailhead: roughly 26–29 miles round trip</li>
+              <li>Usually done as a 2–3 day backpacking trip; the final ridge is a boulder scramble</li>
+            </ul>
+          </li>
+          <li>Longs Peak, Colorado (14,259 ft)
+            <ul>
+              <li>The only 14er in Rocky Mountain National Park</li>
+              <li>Keyhole Route: about 14.5 miles round trip with 5,000+ ft of gain</li>
+              <li>Class 3 scrambling with real exposure, so an alpine start is a must</li>
+            </ul>
+          </li>
+          <li>Mt. Whitney, California (14,505 ft)
+            <ul>
+              <li>Tallest peak in the contiguous United States</li>
+              <li>Whitney Portal trail: about 22 miles round trip and 6,000+ ft of gain</li>
+              <li>Requires winning a permit lottery, so planning starts months ahead</li>
+            </ul>
+          </li>
+        </ol>
+        <p class="note">Trail figures are approximate and vary by source and route variation.</p>
+      </div>
+
+      <!-- YouTube video -->
+      <div class="card" id="video">
+        <h2>Trail preview: Kings Peak</h2>
+        <p>Kings Peak is the natural first one, and it's right here in Utah. This trip report by <em>Prepared for Outdoors</em> walks the whole Henrys Fork route over two days, from the trailhead to the summit ridge.</p>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/alQd9xlEJGw" title="Utah's Highpoint: Kings Peak via Henrys Fork Trail" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- Tableau -->
+      <div class="card" id="data">
+        <h2>Parks by the numbers</h2>
+        <p>Longs Peak sits inside Rocky Mountain National Park, one of the most visited parks in the country. Explore the interactive dashboard below: hover over lines and points to see how visitation to the top national parks has changed over time.</p>
+        <div class="tableau-wrap">
+          <div class="tableauPlaceholder" id="vizNationalParks" style="position: relative">
+            <noscript><a href="https://public.tableau.com/app/profile/alex.mcdaniel/viz/NationalParksVisitation_17001480862160/VisitorstotheNationalParks">View the dashboard on Tableau Public</a></noscript>
+            <object class="tableauViz" style="display:none;">
+              <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+              <param name="embed_code_version" value="3" />
+              <param name="site_root" value="" />
+              <param name="name" value="NationalParksVisitation_17001480862160&#47;VisitorstotheNationalParks" />
+              <param name="tabs" value="no" />
+              <param name="toolbar" value="yes" />
+              <param name="language" value="en-US" />
+            </object>
+          </div>
+        </div>
+        <script>
+          var divElement = document.getElementById('vizNationalParks');
+          var vizElement = divElement.getElementsByTagName('object')[0];
+          vizElement.style.width = '100%';
+          vizElement.style.height = (divElement.offsetWidth < 700 ? 900 : 760) + 'px';
+          var scriptElement = document.createElement('script');
+          scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+          vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+        <p class="note">Dashboard: "Visitors to the National Parks" by Alex McDaniel on <a href="https://public.tableau.com/app/profile/alex.mcdaniel/viz/NationalParksVisitation_17001480862160/VisitorstotheNationalParks" target="_blank" rel="noopener">Tableau Public</a>. Data: National Park Service.</p>
+      </div>
+
+      <!-- Photo gallery -->
+      <div class="card" id="gallery">
+        <h2>Off the trail</h2>
+        <p>When I'm not hiking, I'm on the snow or the water. I've skied 10+ mountains, and summers mean wake surfing.</p>
+        <div class="gallery">
+          <figure>
+            <img src="images/photo-hike.jpg" alt="Dax hiking">
+            <figcaption>On the trail</figcaption>
+          </figure>
+          <figure>
+            <img src="images/photo-ski.jpg" alt="Dax skiing">
+            <figcaption>Ski days</figcaption>
+          </figure>
+          <figure>
+            <img src="images/photo-wakesurf.jpg" alt="Dax wake surfing">
+            <figcaption>Wake surfing</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Link to web app -->
+      <div class="card" id="app">
+        <h2>Play my web app: histor.io</h2>
+        <p>I built histor.io with AI and kept iterating on it. A daily history guessing game. Each day everyone gets the same six events, from easy to expert. You guess the year, a pixel-art time ship flies through history's eras to your guess, and you score up to 1,000 points for how close you landed. The event list has 660 events, so the daily puzzle doesn't repeat for months.</p>
+        <a class="btn" href="app.html">Play histor.io</a>
+        <a class="btn alt" href="index.html">Back to my professional site</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 Dax Hartvigsen · <a href="index.html">Home</a> · <a href="app.html">histor.io</a> · <a href="https://www.linkedin.com/in/dax-hartvigsen-b6b058325/" target="_blank" rel="noopener">LinkedIn</a> · <a href="#top">Back to top ↑</a></p>
+  </div>
+
+</body>
+</html>

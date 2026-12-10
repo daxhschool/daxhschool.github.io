@@ -1,0 +1,58 @@
+/* Site-wide overrides on top of the Start Bootstrap Resume theme */
+:root {
+  --bs-primary: #1f3a5f;
+  --bs-primary-rgb: 31, 58, 95;
+  --accent: #b8901f;
+}
+
+.bg-primary { background-color: #1f3a5f !important; }
+.text-primary { color: #1f3a5f !important; }
+a { color: #1f3a5f; }
+a:hover { color: #b8901f; }
+
+#sideNav .navbar-nav .nav-item .nav-link { color: rgba(255, 255, 255, 0.72); }
+#sideNav .navbar-nav .nav-item .nav-link.active,
+#sideNav .navbar-nav .nav-item .nav-link:hover { color: #ffffff; }
+#sideNav .img-profile { border-color: rgba(255, 255, 255, 0.25); }
+
+h1 .text-primary { color: #1f3a5f !important; }
+.subheading { color: #5a6270; }
+
+.resume-section-content ul.resume-bullets {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+.resume-section-content ul.resume-bullets li { margin-bottom: 0.35rem; }
+
+.date-col { min-width: 13rem; text-align: right; }
+@media (max-width: 767px) { .date-col { text-align: left; margin-top: 0.25rem; } }
+
+.role-meta { color: #6c757d; font-size: 0.95rem; }
+
+.highlight-card {
+  border-left: 4px solid #b8901f;
+  background: #f7f8fa;
+  padding: 1rem 1.25rem;
+  border-radius: 0.25rem;
+}
+
+.btn-outline-navy {
+  color: #1f3a5f;
+  border: 2px solid #1f3a5f;
+  font-weight: 700;
+}
+.btn-outline-navy:hover { background: #1f3a5f; color: #fff; }
+
+.social-icons .social-icon { background-color: #1f3a5f; }
+.social-icons .social-icon:hover { background-color: #b8901f; }
+
+.skill-pill {
+  display: inline-block;
+  background: #eef2f7;
+  color: #1f3a5f;
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  margin: 0 0.4rem 0.5rem 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+}

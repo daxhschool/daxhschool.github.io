@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Elevation comparison: Kings Peak 13,528 ft, Longs Peak 14,259 ft, Mt. Whitney 14,505 ft">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3557"/>
+      <stop offset="1" stop-color="#457b9d"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b7a8f"/>
+      <stop offset="1" stop-color="#3d4a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="420" fill="url(#sky)"/>
+  <!-- gridlines: 12,000 / 13,000 / 14,000 / 15,000 ft -->
+  <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="1">
+    <line x1="70" y1="330" x2="880" y2="330"/>
+    <line x1="70" y1="250" x2="880" y2="250"/>
+    <line x1="70" y1="170" x2="880" y2="170"/>
+    <line x1="70" y1="90" x2="880" y2="90"/>
+  </g>
+  <g fill="#e2e8f0" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end">
+    <text x="62" y="334">12,000 ft</text>
+    <text x="62" y="254">13,000 ft</text>
+    <text x="62" y="174">14,000 ft</text>
+    <text x="62" y="94">15,000 ft</text>
+  </g>
+  <!-- y = 330 - (elev - 12000) * 0.08 ; Kings 13528 -> 207.8 ; Longs 14259 -> 149.3 ; Whitney 14505 -> 129.6 -->
+  <!-- Kings Peak -->
+  <path d="M90 410 L150 300 L185 320 L250 208 L300 268 L330 250 L380 410 Z" fill="url(#rock)"/>
+  <path d="M232 238 L250 208 L268 238 L258 232 L250 240 L242 230 Z" fill="#f8fafc"/>
+  <!-- Longs Peak (flat-topped) -->
+  <path d="M340 410 L410 290 L440 300 L490 160 L530 149 L555 160 L600 260 L640 410 Z" fill="url(#rock)"/>
+  <path d="M478 192 L490 160 L530 149 L555 160 L566 186 L548 176 L530 184 L512 172 L494 184 Z" fill="#f8fafc"/>
+  <!-- Mt Whitney (jagged crest) -->
+  <path d="M600 410 L650 300 L675 310 L705 220 L725 240 L745 160 L760 175 L775 130 L790 150 L800 138 L830 240 L880 410 Z" fill="url(#rock)"/>
+  <path d="M752 166 L760 175 L775 130 L790 150 L800 138 L812 176 L796 168 L784 180 L770 166 Z" fill="#f8fafc"/>
+  <!-- summit markers -->
+  <g fill="#ffd166">
+    <circle cx="250" cy="208" r="5"/>
+    <circle cx="530" cy="149" r="5"/>
+    <circle cx="775" cy="130" r="5"/>
+  </g>
+  <g font-family="Georgia, serif" fill="#ffffff" text-anchor="middle">
+    <text x="250" y="188" font-size="18" font-weight="700">Kings Peak</text>
+    <text x="250" y="170" font-size="13" fill="#ffd166">13,528 ft · Utah</text>
+    <text x="530" y="128" font-size="18" font-weight="700">Longs Peak</text>
+    <text x="530" y="110" font-size="13" fill="#ffd166">14,259 ft · Colorado</text>
+    <text x="775" y="108" font-size="18" font-weight="700">Mt. Whitney</text>
+    <text x="775" y="90" font-size="13" fill="#ffd166">14,505 ft · California</text>
+  </g>
+  <text x="450" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#ffffff">Three summits, one goal</text>
+</svg>
